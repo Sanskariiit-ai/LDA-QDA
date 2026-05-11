@@ -1,0 +1,36 @@
+# MNIST Digit Classification using PCA, LDA, and QDA
+
+This project implements a Statistical Machine Learning pipeline for handwritten digit classification using the MNIST dataset. The program applies Principal Component Analysis (PCA) for dimensionality reduction and reconstruction, followed by Fisher Discriminant Analysis (FDA), Linear Discriminant Analysis (LDA), and Quadratic Discriminant Analysis (QDA) for classification.
+
+## Features
+
+- Loads and preprocesses MNIST handwritten digit images
+- Uses PCA for dimensionality reduction
+- Reconstructs images from reduced dimensions
+- Applies FDA/LDA for class separation
+- Uses LDA and QDA classifiers
+- Evaluates training and testing accuracy
+- Visualizes PCA and FDA projections
+
+## Dataset
+
+The project uses the MNIST handwritten digits dataset.
+
+Classes used:
+- 0
+- 1
+- 2
+
+## Algorithms Used
+
+- Principal Component Analysis (PCA)
+- Fisher Discriminant Analysis (FDA)
+- Linear Discriminant Analysis (LDA)
+- Quadratic Discriminant Analysis (QDA)
+
+## Requirements
+
+Install dependencies using:
+
+```bash
+pip install -r requirements.txt
